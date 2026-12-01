@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <title>NEURO | Neural Interface Lab</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #080d1b;
+      color: #e8efff;
+      font-family: Arial, sans-serif;
+    }
+    main {
+      max-width: 850px;
+      margin: auto;
+    }
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid #24334f;
+    }
+    h1 {
+      color: #7dd3fc;
+      letter-spacing: 5px;
+    }
+    .panel {
+      background: #111c32;
+      border: 1px solid #263b5e;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: 0;
+      border-radius: 8px;
+      padding: 12px 18px;
+      margin: 5px;
+      font-size: 15px;
+    }
+    button:active { opacity: .7; }
+    #signal {
+      width: 100%;
+      height: 180px;
+      background: #080d1b;
+      border-radius: 8px;
+    }
+    .muted { color: #9aabc7; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>NEURO</h1>
+    <p class="muted">NEURAL INTERFACE LABORATORY</p>
+    <p>Artificial Neural Signal Experiment</p>
+  </header>
+
+  <section class="panel">
+    <h2>Signal Generator</h2>
+    <p class="muted">
+      Generate artificial neural-like signals
+      for experimental classification.
+    </p>
+    <button id="start">Start Experiment</button>
+    <button id="stop">Stop</button>
+    <canvas id="signal"></canvas>
+  </section>
+
+  <section class="panel">
+    <h2>Classification</h2>
+    <p>Detected pattern:
+      <strong id="pattern">Waiting...</strong>
+    </p>
+    <p>Confidence:
+      <strong id="confidence">0%</strong>
+    </p>
+    <p class="muted" id="status">
+      Experiment not started.
+    </p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
